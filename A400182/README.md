@@ -1,4 +1,4 @@
-# OEIS A400182 — First-Repeat Times in the Reduced 6k ± {1,2}/5 Collatz-Type Map
+# OEIS A400182 — First-Repeat Times in the Reduced (6k±{1,2})/5 Collatz-Type Map
 
 ## Author
 
@@ -321,7 +321,7 @@ The mathematical framework underlying OEIS A400182 is documented in the followin
 
 ### Primary Research — Official OEIS Reference
 
-**The Reduced 6k ± {1, 2}/5 Collatz-Type Domain with Three Observed Attractors up to 10^11**
+**The Reduced (6k±{1,2})/5 Collatz-Type Domain with Three Observed Attractors up to 10^11**
 
 - Author: Farhad Banazadeh
 - Publication year: 2026
