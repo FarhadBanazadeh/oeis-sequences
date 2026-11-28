@@ -15,4 +15,4 @@ This repository contains data, computations, and b-files for integer sequences r
 
 ## Contact
 - Email: [fn.bana@hotmail.com]
-- Location: Tehran, Iran
+
