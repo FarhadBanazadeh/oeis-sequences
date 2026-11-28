@@ -22,4 +22,4 @@ All sequence-specific information, computational bounds, publication histories, 
 
 **Explore the research collection:** [OEIS Research Archive](OEIS/)
 
-
+https://oeis.org/search?q=farhad+banazadeh&language=english&go=Search
