@@ -7,7 +7,7 @@
 - OEIS submission date: September 30, 2026
 - OEIS status: Approved
 - OEIS sequence: [A399120](https://oeis.org/A399120)
-- Research paper DOI: [10.5281/zenodo.22662979](https://doi.org/10.5281/zenodo.22662979)
+- Research paper DOI: [10.5281/zenodo.22662979](https://doi.org/10.5281/zenodo.22662980)
 
 ## Overview
 
@@ -135,7 +135,7 @@ This sequence is associated with the research paper:
 
 Farhad Banazadeh, Zenodo, 2026.
 
-DOI: [10.5281/zenodo.22662979](https://doi.org/10.5281/zenodo.22662979)
+DOI: [10.5281/zenodo.22662979](https://doi.org/10.5281/zenodo.22662980)
 
 The research investigates:
 
