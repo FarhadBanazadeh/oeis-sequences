@@ -1,18 +1,25 @@
 # Integer Sequences — Farhad Banazadeh
 
-Independent mathematics researcher based in Tehran, Iran.
+## Research Archive and OEIS Documentation
 
-## About
-This repository contains data, computations, and b-files for integer sequences related to my OEIS contributions.
+This repository maintains an evolving collection of generalized Collatz-type dynamical systems and their associated integer sequences.
 
-## Research Interests
-- Integer sequences
-- Number theory
-- Prime patterns and prime pairs
-- Recursive sequences
-- Modular arithmetic
-- Diophantine equations
+Each mathematical investigation is documented independently within its corresponding OEIS directory, allowing the research archive to expand without requiring structural changes to this main README.
 
-## Contact
-- Email: [fn.bana@hotmail.com]
+Individual sequence directories may include:
+
+- Mathematical definitions and theoretical analysis.
+- Admissible starting domains and reduction mechanisms.
+- Periodic orbits and observed attractors.
+- Computational implementations.
+- OEIS b-files and reproducible datasets.
+- Computational verification results.
+- Research publications and permanent DOI references.
+- Authorship and contribution history.
+- Open mathematical problems and convergence conjectures.
+
+All sequence-specific information, computational bounds, publication histories, and research references are maintained within the corresponding individual directories.
+
+**Explore the research collection:** [OEIS Research Archive](OEIS/)
+
 
