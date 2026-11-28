@@ -1,4 +1,4 @@
-# OEIS A118120 — Pell-Orbit Characterization of x² + (x + 17)² = y²
+# OEIS A118120 — Pell-Orbit Characterization of x²+(x+17)²=y²
 
 ## Authors and Research Contributions
 
