@@ -7,7 +7,7 @@
 - OEIS submission date: September 30, 2026
 - OEIS status: Approved
 - OEIS sequence: [A399120](https://oeis.org/A399120)
-- Research paper DOI: [10.5281/zenodo.22662979](https://doi.org/10.5281/zenodo.22662980)
+- Research paper DOI: [10.5281/zenodo.22662980](https://doi.org/10.5281/zenodo.22662980)
 
 ## Overview
 
@@ -135,7 +135,7 @@ This sequence is associated with the research paper:
 
 Farhad Banazadeh, Zenodo, 2026.
 
-DOI: [10.5281/zenodo.22662979](https://doi.org/10.5281/zenodo.22662980)
+DOI: [10.5281/zenodo.22662980](https://doi.org/10.5281/zenodo.22662980)
 
 The research investigates:
 
@@ -163,7 +163,7 @@ Finite exhaustive computational verification does not constitute a proof of univ
 ## References
 
 1. Farhad Banazadeh, [OEIS A399120](https://oeis.org/A399120), The On-Line Encyclopedia of Integer Sequences, 2026.
-2. Farhad Banazadeh, *A Ternary (4k - 1(2))/3 Collatz-Type Map: Exact 3-Adic Symbolic Dynamics, a Density-One First-Descent Theorem, Algebraic Cycle Analysis, and Exhaustive Computational Verification up to 10^11*, Zenodo, 2026. DOI: [10.5281/zenodo.22662979](https://doi.org/10.5281/zenodo.22662979).
+2. Farhad Banazadeh, *A Ternary (4k - 1(2))/3 Collatz-Type Map: Exact 3-Adic Symbolic Dynamics, a Density-One First-Descent Theorem, Algebraic Cycle Analysis, and Exhaustive Computational Verification up to 10^11*, Zenodo, 2026. DOI: [10.5281/zenodo.22662980](https://doi.org/10.5281/zenodo.22662980).
 3. [Official OEIS B-file](https://oeis.org/A399120/b399120.txt).
 
 ## Citation
@@ -172,7 +172,7 @@ Banazadeh, F. (2026). OEIS A399120 — First-Repeat Times in a Reduced Ternary C
 
 https://oeis.org/A399120
 
-Related research DOI: https://doi.org/10.5281/zenodo.22662979
+Related research DOI: https://doi.org/10.5281/zenodo.22662980
 
 ---
 
