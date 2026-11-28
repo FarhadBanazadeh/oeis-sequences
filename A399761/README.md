@@ -125,6 +125,19 @@ The research investigates a residue-dependent ternary Collatz-type transformatio
 
 Finite computational verification should not be interpreted as a proof of universal convergence or the absence of additional cycles beyond the verified range.
 
+### Original Research — Version 1.0
+
+The original version of this research was published on September 3, 2026:
+
+**A Ternary (4k+1(2))/3 Collatz-Type Map with Two Attracting Cycles: Theoretical Analysis and Exhaustive Computational Verification up to 10^9**
+
+- Author: Farhad Banazadeh
+- Version: 1.0
+- Publication type: Preprint
+- DOI: https://doi.org/10.5281/zenodo.22279137
+
+This foundational version established the initial research framework and reported exhaustive computational verification up to 10^9. The subsequent research extended the computational verification to 10^11.
+
 ## Related OEIS Sequences
 
 - [A001651](https://oeis.org/A001651) — Positive integers not divisible by 3.
