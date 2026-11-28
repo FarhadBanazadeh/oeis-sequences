@@ -827,19 +827,6 @@ Banazadeh, F. (2026). *A Unified Pell-Orbit Theory for the Diophantine Equation 
 
 https://doi.org/10.5281/zenodo.23592032
 
-## 21. Researcher Information
-
-**Farhad Banazadeh**
-
-Independent Mathematics Researcher
-
-Tehran, Iran
-
-- **ORCID:** [0009-0004-7023-0298](https://orcid.org/0009-0004-7023-0298)
-- **OEIS:** [Farhad Banazadeh](https://oeis.org/wiki/User:Farhad_Banazadeh)
-- **GitHub:** [FarhadBanazadeh](https://github.com/FarhadBanazadeh)
-- **Email:** [fn.bana@hotmail.com](mailto:fn.bana@hotmail.com)
-
 ## Research Integrity and Data Attribution Statement
 
 The original authorship of OEIS A118120 is attributed to Mohamed Bouhamida.
