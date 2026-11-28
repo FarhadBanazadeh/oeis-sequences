@@ -1,5 +1,4 @@
-# OEIS A241976 — Pell-Orbit Characterization of 
-x²+(x+3)²=y²
+# OEIS A241976 — Pell-Orbit Characterization of x²+(x+3)²=y²
 
 ## Authors and Research Contributions
 
