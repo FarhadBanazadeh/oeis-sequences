@@ -1,4 +1,4 @@
-# OEIS A241976 — Pell-Orbit Characterization of x² + (x + 3)² = y²
+# OEIS A241976 — Pell-Orbit Characterization of x²+(x+3)²=y²
 
 ## Authors and Research Contributions
 
@@ -406,7 +406,7 @@ $$x^2+(x+d)^2=y^2.$$
 
 The associated research publication is:
 
-**A Unified Pell-Orbit Theory for the Diophantine Equation x² + (x+d)² = y²: Complete Parametrization, Recurrences, and an OEIS Catalogue**
+**A Unified Pell-Orbit Theory for the Diophantine Equation x²+(x+d)²=y²: Complete Parametrization, Recurrences, and an OEIS Catalogue**
 
 - Author: Farhad Banazadeh.
 - Publication year: 2026.
