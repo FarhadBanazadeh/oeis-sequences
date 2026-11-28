@@ -505,8 +505,6 @@ https://doi.org/10.5281/zenodo.23592032
 
 Independent Mathematics Researcher
 
-Tehran, Iran
-
 - ORCID: [0009-0004-7023-0298](https://orcid.org/0009-0004-7023-0298)
 - OEIS: [Farhad Banazadeh](https://oeis.org/wiki/User:Farhad_Banazadeh)
 - GitHub: [FarhadBanazadeh](https://github.com/FarhadBanazadeh)
