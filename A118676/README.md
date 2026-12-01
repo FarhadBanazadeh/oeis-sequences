@@ -1,4 +1,4 @@
-# OEIS A118676 — Pell-Orbit Characterization of x² + (x + 79)² = y²
+# OEIS A118676 — Pell-Orbit Characterization of x²+(x+79)²=y²
 
 ## Authors and Research Contributions
 
